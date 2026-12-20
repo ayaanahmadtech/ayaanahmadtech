@@ -58,7 +58,7 @@ Hello! I'm a DevOps engineering professional working in the telecommunications i
 
 **Containers & Observability**
 
-[![Observability](https://skillicons.dev/icons?i=docker,kubernetes,prometheus,grafana,nginx)](https://skillicons.dev)
+[![Observability](https://skillicons.dev/icons?i=docker,prometheus,grafana,nginx)](https://skillicons.dev)
 
 **Databases**
 
